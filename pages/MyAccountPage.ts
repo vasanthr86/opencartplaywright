@@ -29,7 +29,7 @@ async isMyAccountPageExists(): Promise<boolean>  {
             console.log(`Error checking My Account page heading visibility: ${error}`);
             return false;
         }
-
+  
 
 }
 
